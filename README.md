@@ -2,7 +2,7 @@
 
 Portafolio de diseño industrial, UX/UI e interacción, publicado en GitHub Pages.
 
-**Portafolio publicado:** [PEGA AQUÍ el link, por ejemplo https://marcezm.github.io/NOMBRE-DEL-REPO/]
+**Portafolio publicado:** (https://marcezm.github.io/Portafolio-interaccion/)
 
 ![Captura de la landing](assets/img/captura-landing.png)
 
